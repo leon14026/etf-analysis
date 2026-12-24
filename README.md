@@ -36,7 +36,7 @@ ETFs were chosen as investable proxies for major mutual fund categories, since C
 | XEQT.TO | 13.61%      | 12.99%   | 0.75     | 19.55%       |
 | XGRO.TO | 10.55%      | 10.93%   | 0.61     | 18.39%       |
 | XEF.TO  | 10.36%      | 13.35%   | 0.51     | 24.58%       |
-| XBB.TO  | -0.45%      | 6.50%    | -0.62    | 17.54%       |
+| XBB.TO  | -0.35%      | 6.50%    | -0.62    | 17.54%       |
 
 ## Equal-Weight Portfolio Result
 
@@ -51,7 +51,7 @@ ETFs were chosen as investable proxies for major mutual fund categories, since C
 
 **1. Diversification beat the average single ETF but did not beat the best.** The equal-weight portfolio achieved a Sharpe of 0.69 versus an average single-ETF Sharpe of 0.50, an improvement of roughly 38%. However, Canadian equity alone (XIC.TO, Sharpe 0.92) outperformed the diversified portfolio on a risk-adjusted basis. Diversification reduced volatility from a single-ETF average of \~12% down to 10.34%, but the volatility reduction came at the cost of return because the bond and international components underperformed Canadian equity over this specific window.
 
-**2. Bonds were the source of low correlation but also of return drag.** XBB.TO returned -0.45% annualized with a -0.62 Sharpe over the analysis window, reflecting the 2022 rate-hike cycle that produced one of the worst bond markets in decades. Bond correlations with equity holdings ranged from 0.13 to 0.20, the lowest in the universe — the textbook diversification property. The portfolio benefited from those low correlations (cutting volatility) while paying the cost of including a negative-return holding (lowering return).
+**2. Bonds were the source of low correlation but also of return drag.** XBB.TO returned -0.35% annualized with a -0.62 Sharpe over the analysis window, reflecting the 2022 rate-hike cycle that produced one of the worst bond markets in decades. Bond correlations with equity holdings ranged from 0.13 to 0.20, the lowest in the universe — the textbook diversification property. The portfolio benefited from those low correlations (cutting volatility) while paying the cost of including a negative-return holding (lowering return).
 
 **3. The 2022 drawdown is where diversification did not protect investors.** The portfolio's largest drawdown was 17.6% in late 2022, occurring during a period when both equities and bonds fell simultaneously due to rising rates and inflation. This regime breaks the typical diversification assumption (that bonds rise when equities fall) and is a useful reminder that historical correlation structures can shift under macro stress.
 
